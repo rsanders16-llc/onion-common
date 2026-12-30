@@ -2,7 +2,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.github.freenet-mobile</groupId>
     <artifactId>onion-common</artifactId>
-    <version>0.0.3</version>
+    <version>0.0.rsanders16</version>
     <packaging>jar</packaging>
     <url>https://github.com/freenet-mobile/onion-common</url>
     <build></build>
